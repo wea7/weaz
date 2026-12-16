@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "Cute GunPack",
+      "author": "Hype Studio",
+      "description": "Заменено: Помповый дробовик, Штурмовой автомат, Штурмовой укороченный автомат",
+      "image": "https://raw.githubusercontent.com/wea7/weaz/main/1.png",
+      "url": "https://github.com/wea7/weaz/releases/download/123/Cute_GunPack.nonerai",
+      "new": true
+    }
+  ]
+}
