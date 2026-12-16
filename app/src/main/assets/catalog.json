@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "purplevoid",
+      "title": "PurpleVoid Assembly",
+      "author": "Kise Mods",
+      "description": "HUD | Листва | GunPack | Blood | Пикапы | Карта | Звуки стрельбы",
+      "image": "",
+      "url": "https://example.com/purplevoid.nonerai",
+      "new": true
+    },
+    {
+      "id": "demo2",
+      "title": "Демо-сборка 2",
+      "author": "Автор",
+      "description": "Пример второй записи каталога. Замените на свои данные.",
+      "image": "",
+      "url": "https://example.com/demo2.nonerai",
+      "new": false
+    },
+    {
+      "id": "demo3",
+      "title": "Демо-сборка 3",
+      "author": "Автор",
+      "description": "Пример третьей записи.",
+      "image": "",
+      "url": "https://example.com/demo3.nonerai",
+      "new": false
+    }
+  ]
+}
